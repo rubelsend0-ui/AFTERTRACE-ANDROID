@@ -48,13 +48,17 @@ jobs:
         run: |
           gradle -p "${{ steps.project.outputs.dir }}" tasks
 
+      - name: Clean Android build and KSP caches
+        run: |
+          gradle -p "${{ steps.project.outputs.dir }}" clean --no-build-cache --no-configuration-cache
+
       - name: Run Unit Tests
         run: |
-          gradle -p "${{ steps.project.outputs.dir }}" test
+          gradle -p "${{ steps.project.outputs.dir }}" test --no-build-cache --no-configuration-cache --rerun-tasks
 
       - name: Build Debug APK
         run: |
-          gradle -p "${{ steps.project.outputs.dir }}" :app:assembleDebug
+          gradle -p "${{ steps.project.outputs.dir }}" :app:assembleDebug --no-build-cache --no-configuration-cache --rerun-tasks
 
       - name: Upload APK
         uses: actions/upload-artifact@v4
