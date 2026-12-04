@@ -1,0 +1,9 @@
+
+local.properties
+.env
+.env.*
+!.env.example
+*.jks
+*.keystore
+google-services.json
+service-account*.json

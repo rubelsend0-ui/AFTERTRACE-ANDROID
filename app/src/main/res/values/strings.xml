@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AFTERTRACE</string>
+    <string name="app_tagline">The Internet never forgets. Your app should.</string>
+
+    <string name="nav_home">Home</string>
+    <string name="nav_discover">Discover</string>
+    <string name="nav_timeline">Timeline</string>
+    <string name="nav_search">Search</string>
+    <string name="nav_vault">Vault</string>
+
+    <string name="capture">Capture</string>
+    <string name="capture_link">Save a link</string>
+    <string name="capture_note">Write a note</string>
+    <string name="capture_image">Import image</string>
+    <string name="capture_pdf">Import PDF</string>
+
+    <string name="share_capture_title">Save to AFTERTRACE</string>
+    <string name="share_capture_progress">Capturing…</string>
+    <string name="share_capture_done">Saved to AFTERTRACE</string>
+    <string name="share_capture_failed">Could not save this content</string>
+
+    <string name="vault_locked_title">Vault locked</string>
+    <string name="vault_unlock">Unlock with biometrics</string>
+    <string name="vault_use_pin">Use PIN</string>
+
+    <string name="empty_home_title">Your memory starts here</string>
+    <string name="empty_home_body">Save a link, a screenshot or a thought. AFTERTRACE keeps it findable.</string>
+    <string name="empty_search_title">Search everything you saved</string>
+    <string name="empty_search_body">Try “the AI business article from last month”.</string>
+    <string name="empty_timeline_title">Nothing on the timeline yet</string>
+    <string name="empty_vault_title">The vault is empty</string>
+
+    <string name="content_desc_memory_image">Preview image of a saved memory</string>
+    <string name="content_desc_back">Back</string>
+</resources>

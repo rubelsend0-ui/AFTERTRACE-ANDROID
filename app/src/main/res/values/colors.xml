@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="aftertrace_black">#050506</color>
+    <color name="aftertrace_charcoal">#121215</color>
+    <color name="aftertrace_iris">#7C6BFF</color>
+    <color name="aftertrace_mint">#4ED8B4</color>
+    <color name="aftertrace_amber">#F5B54A</color>
+    <color name="ic_launcher_background">#050506</color>
+</resources>
