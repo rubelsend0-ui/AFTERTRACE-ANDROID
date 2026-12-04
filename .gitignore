@@ -1,0 +1,36 @@
+# Android
+*.iml
+.gradle/
+local.properties
+/android/.idea/
+/android/build/
+/android/app/build/
+/android/app/release/
+*.jks
+*.keystore
+keystore.properties
+captures/
+.externalNativeBuild
+.cxx
+/android/app/schemas/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+*.sqlite3
+*.db
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+htmlcov/
+.coverage
+
+# OS / editors
+.DS_Store
+Thumbs.db
+*.log

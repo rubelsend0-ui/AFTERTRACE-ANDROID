@@ -1,0 +1,15 @@
+# AFTERTRACE backend — pinned to versions verified against the test suite
+fastapi==0.165.1
+uvicorn[standard]==0.44.0
+sqlalchemy==2.1.9
+psycopg2-binary==2.9.13
+alembic==1.20.1
+pydantic==2.14.4
+pydantic-settings==2.16.4
+email-validator==2.4.0
+python-jose[cryptography]==3.5.0
+bcrypt==5.1.0
+python-multipart==0.0.34
+httpx==0.28.1
+# Optional: distributed rate limiting. Falls back to in-process when absent.
+redis>=5.0
