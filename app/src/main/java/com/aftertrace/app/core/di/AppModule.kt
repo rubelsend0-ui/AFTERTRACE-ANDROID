@@ -2,19 +2,17 @@ package com.aftertrace.app.core.di
 
 import android.content.Context
 import androidx.room.Room
-import com.aftertrace.app.data.ai.AiProviderFactory
 import com.aftertrace.app.data.local.AftertraceDatabase
 import com.aftertrace.app.data.local.dao.CollectionDao
 import com.aftertrace.app.data.local.dao.MemoryDao
 import com.aftertrace.app.data.local.dao.RecentSearchDao
 import com.aftertrace.app.data.local.dao.SyncQueueDao
 import com.aftertrace.app.data.local.dao.TagDao
+import com.aftertrace.app.data.local.dao.VaultDao
 import com.aftertrace.app.data.remote.AftertraceApi
 import com.aftertrace.app.data.remote.AuthInterceptor
 import com.aftertrace.app.data.remote.BaseUrlInterceptor
 import com.aftertrace.app.data.remote.TokenAuthenticator
-import com.aftertrace.app.data.security.SecureStore
-import com.aftertrace.app.data.security.VaultCipher
 import dagger.Module
 import dagger.Provides
 import dagger.hilt.InstallIn
@@ -59,19 +57,7 @@ object AppModule {
     @Provides fun provideCollectionDao(db: AftertraceDatabase): CollectionDao = db.collectionDao()
     @Provides fun provideSyncQueueDao(db: AftertraceDatabase): SyncQueueDao = db.syncQueueDao()
     @Provides fun provideRecentSearchDao(db: AftertraceDatabase): RecentSearchDao = db.recentSearchDao()
-
-    @Provides
-    @Singleton
-    fun provideSecureStore(@ApplicationContext context: Context): SecureStore = SecureStore(context)
-
-    @Provides
-    @Singleton
-    fun provideVaultCipher(secureStore: SecureStore): VaultCipher = VaultCipher(secureStore)
-
-    @Provides
-    @Singleton
-    fun provideAiProviderFactory(secureStore: SecureStore, json: Json): AiProviderFactory =
-        AiProviderFactory(secureStore, json)
+    @Provides fun provideVaultDao(db: AftertraceDatabase): VaultDao = db.vaultDao()
 
     @Provides
     @Singleton
