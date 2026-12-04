@@ -1,6 +1,6 @@
 # AFTERTRACE backend — pinned to versions verified against the test suite
 fastapi==0.165.1
-uvicorn[standard]==0.44.0
+uvicorn[standard]==0.55.0
 sqlalchemy==2.1.9
 psycopg2-binary==2.9.13
 alembic==1.20.1
