@@ -54,7 +54,7 @@ jobs:
 
       - name: Run Unit Tests
         run: |
-          gradle -p "${{ steps.project.outputs.dir }}" test --no-build-cache --no-configuration-cache --rerun-tasks
+          gradle -p "${{ steps.project.outputs.dir }}" :app:testDebugUnitTest --no-build-cache --no-configuration-cache --rerun-tasks
 
       - name: Build Debug APK
         run: |
